@@ -1,4 +1,3 @@
-# Hidora
 Hidora is a command-line based tool that uses a list of pre-defined commands for the brute-force password cracking tool Hydra, designed to make the process of attacking specific protocols easier and quicker.
 
 ## Supported protocols:
@@ -59,3 +58,8 @@ Hidora is a command-line based tool that uses a list of pre-defined commands for
     <td class="tg-yw4l"></td>
   </tr>
 </table>
+
+## Wiki:
+* Instructions for use
+* Requirements
+* Disclaimer
