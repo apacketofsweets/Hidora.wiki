@@ -60,6 +60,6 @@ Hidora is a command-line based tool that uses a list of pre-defined commands for
 </table>
 
 ## Wiki:
-* Instructions for use
-* Requirements
-* Disclaimer
+* [Instructions for use](https://github.com/apacketofsweets/Hidora/wiki/Instructions-for-use)
+* [Requirements](https://github.com/apacketofsweets/Hidora/wiki/Requirements)
+* [Disclaimer](https://github.com/apacketofsweets/Hidora/wiki/Disclaimer)
